@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>بيئة التعلم المصغر التكيفي - د. نجوى إبراهيم الأعصر</title>
+<style>
+*{box-sizing:border-box;font-family:'Segoe UI',Tahoma,sans-serif}
+body{background:linear-gradient(rgba(244,247,246,0.85),rgba(244,247,246,0.92)),url('bg.jpg') no-repeat center center fixed;background-size:cover;color:#1d3557;margin:0;padding:0;line-height:1.6}
+.container{max-width:850px;margin:20px auto;padding:15px}
+.card{background:#fff;border-radius:16px;padding:25px;box-shadow:0 8px 24px rgba(0,0,0,.08);margin-bottom:20px}
+.header{text-align:center;background:linear-gradient(135deg,#0f4c81,#1d6fa5);color:#fff;padding:25px 15px;border-radius:16px;margin-bottom:20px}
+.header h1{margin:0 0 8px;font-size:1.5rem}
+.header p{margin:0;opacity:.95;font-size:.95rem}
+.author-badge{margin-top:10px;font-weight:bold;background:rgba(255,255,255,0.18);display:inline-block;padding:6px 18px;border-radius:20px}
+.btn{display:block;background:#0f4c81;color:#fff;border:none;padding:14px 20px;border-radius:10px;font-size:1rem;font-weight:bold;cursor:pointer;width:100%;margin-top:10px;text-align:center}
+.btn:hover{background:#0a365c}
+.btn-success{background:#2a9d8f}
+.btn-danger{background:#e63946}
+.btn-outline{background:transparent;border:2px solid #0f4c81;color:#0f4c81}
+.nav-row{display:flex;gap:10px;margin-top:15px}
+.input-group{margin-bottom:15px}
+.input-group label{display:block;font-weight:bold;margin-bottom:6px}
+.input-group input{width:100%;padding:12px;border:2px solid #ddd;border-radius:10px;font-size:1rem}
+.skill-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin-top:10px}
+@media(max-width:600px){.skill-grid{grid-template-columns:1fr}}
+.skill-card{border:2px solid #e0e6ed;border-radius:14px;padding:18px;text-align:center;cursor:pointer;background:#fafbfc}
+.skill-card:hover{border-color:#0f4c81;background:#eef5fc}
+.media-box{background:#eef2f5;border:2px dashed #b0c4de;border-radius:12px;padding:15px;text-align:center;margin:15px 0}
+.media-box img,.media-box video{max-width:100%;border-radius:10px;max-height:300px}
+.drill-box{background:#fff8f0;border:2px solid #f4a261;border-radius:14px;padding:20px;margin-top:20px}
+.drill-header{color:#d62828;font-size:1.15rem;font-weight:bold;margin-bottom:10px}
+.reps-badge{background:#e76f51;color:#fff;padding:5px 14px;border-radius:20px;font-size:.9rem;font-weight:bold;display:inline-block;margin:8px 0}
+.option-btn{display:block;width:100%;text-align:right;background:#f8f9fa;border:2px solid #dee2e6;padding:14px 18px;border-radius:10px;margin-bottom:10px;font-size:1rem;font-weight:bold;cursor:pointer}
+.option-btn:hover{border-color:#0f4c81;background:#e9ecef}
+.badge{display:inline-block;padding:4px 12px;border-radius:20px;font-size:.85rem;font-weight:bold;margin-top:6px}
+.badge-micro{background:#e0fbfc;color:#006d77}
+.badge-remedial{background:#ffe5d9;color:#d62828}
+.progress-bar{width:100%;background:#e9ecef;height:10px;border-radius:10px;overflow:hidden;margin-bottom:15px}
+.progress-fill{height:100%;background:#2a9d8f;width:0%;transition:width .4s ease}
+.hidden{display:none!important}
+.feedback-box{padding:15px;border-radius:10px;margin-top:15px;font-weight:bold}
+.feedback-error{background:#fff0f3;border-right:5px solid #e63946;color:#800f2f}
+.feedback-success{background:#f0fff4;border-right:5px solid #2a9d8f;color:#1b4332}
+table{width:100%;border-collapse:collapse;margin-top:15px;font-size:.9rem}
+th,td{border:1px solid #ddd;padding:10px;text-align:center}
+th{background:#0f4c81;color:#fff}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="header">
+<h1>🏓 بيئة التعلم المصغر التكيفي</h1>
+<p>تحسين مستوى التحصيل المعرفي والأداء المهاري في تنس الطاولة لمهارتي (الضربة الأمامية المستقيمة والضربة الخلفية المستقيمة)</p>
+<div class="author-badge">إعداد: مدرس دكتور / نجوى إبراهيم الأعصر</div>
+</div>
+
+<div id="screen-login" class="card">
+<h2>بيانات التلميذة</h2>
+<div style="background:#eef5fc;border-right:5px solid #0f4c81;padding:12px 15px;border-radius:10px;margin-bottom:15px;font-size:.95rem">
+<strong>أهلاً ومرحباً بكِ تلميذتي العزيزة في بيئة التعلم المصغر التكيفي! 🌟</strong><br>
+نتمنى لكِ رحلة تعليمية ممتعة لإتقان مهارتي الضربة الأمامية والضربة الخلفية المستقيمة في تنس الطاولة. سجلي بياناتكِ بالأسفل لنبدأ معاً!
+</div>
+<div class="input-group"><label>الاسم ثلاثي:</label><input type="text" id="student-name" placeholder="اكتبي اسمكِ هنا..."></div>
+<div class="input-group"><label>الفصل / المجموعة:</label><input type="text" id="student-class" placeholder="مثال: 1/1"></div>
+<div class="nav-row">
+<button type="button" class="btn btn-outline" onclick="location.reload()">➡️ السابق</button>
+<button type="button" class="btn" onclick="startApp()">التالي (ابدئي التعلم) ⬅️</button>
+</div>
+<button type="button" class="btn btn-outline" style="margin-top:15px;font-size:.9rem" onclick="showResearcherPanel()">📊 لوحة تقارير الباحث</button>
+</div>
+
+<div id="screen-skills" class="card hidden">
+<h2>أهلاً بكِ يا بطلة <span id="display-name"></span> 👋</h2>
+<p>اختاري الدرس المصغر الذي تودين دراسته والتدرب عليه:</p>
+<h3 style="color:#0f4c81;border-bottom:2px solid #eef2f5;padding-bottom:5px">🏓 أولاً: الضربة الأمامية المستقيمة</h3>
+<div class="skill-grid">
+<div class="skill-card" onclick="selectSkill('f1')"><h4>الدرس (1): تعليم المهارة وتدريبات متدرجة</h4><span class="badge badge-micro">تأسيس معرفي + تدريبات متدرجة</span></div>
+<div class="skill-card" onclick="selectSkill('f2')"><h4>الدرس (2): معلومات متعمقة وتدريبات متقدمة</h4><span class="badge badge-micro">معلومات فنية + تدريبات متقدمة</span></div>
+</div>
+<h3 style="color:#2a9d8f;border-bottom:2px solid #eef2f5;padding-bottom:5px;margin-top:20px">🎯 ثانياً: الضربة الخلفية المستقيمة</h3>
+<div class="skill-grid">
+<div class="skill-card" onclick="selectSkill('b1')"><h4>الدرس (3): تعليم المهارة وتدريبات متدرجة</h4><span class="badge badge-micro">تأسيس معرفي + تدريبات متدرجة</span></div>
+<div class="skill-card" onclick="selectSkill('b2')"><h4>الدرس (4): معلومات متعمقة وتدريبات متقدمة</h4><span class="badge badge-micro">معلومات فنية + تدريبات متقدمة</span></div>
+</div>
+<h3 style="color:#e76f51;border-bottom:2px solid #eef2f5;padding-bottom:5px;margin-top:20px">⚡ ثالثاً: دمج المهارتين (الأمامية + الخلفية)</h3>
+<div class="skill-grid">
+<div class="skill-card" onclick="selectSkill('m1')"><h4>الدرس (5): تعليم الربط وتدريبات متدرجة</h4><span class="badge badge-micro">تأسيس الربط + تدريبات متدرجة</span></div>
+<div class="skill-card" onclick="selectSkill('m2')"><h4>الدرس (6): معلومات تكتيكية وتدريبات متقدمة</h4><span class="badge badge-micro">معلومات متعمقة + تدريبات متقدمة</span></div>
+</div>
+<button type="button" class="btn btn-outline" style="margin-top:20px" onclick="showScreen('screen-login')">➡️ السابق (تعديل البيانات)</button>
+</div>
+<div id="screen-pretest" class="card hidden">
+<span class="badge badge-micro">تحديد المستوى المبدئي (الاختبار القبلي)</span>
+<h3 id="pretest-skill-title"></h3>
+<div id="pretest-container"></div>
+<div class="nav-row">
+<button type="button" class="btn btn-outline" onclick="showScreen('screen-skills')">➡️ السابق</button>
+<button type="button" class="btn btn-success" onclick="submitPretest()">اعتماد الإجابات وبدء الدرس ✅</button>
+</div>
+</div>
+
+<div id="screen-module" class="card hidden">
+<div class="progress-bar"><div id="progress-fill" class="progress-fill"></div></div>
+<span id="module-badge" class="badge badge-micro"></span>
+<h2 id="module-title"></h2>
+<div style="background:#f8fbff;padding:15px;border-radius:12px;border:1px solid #d0e1f9">
+<h3 style="margin-top:0;color:#0f4c81">📖 أولاً: الجانب المعرفي (الشرح التوضيحي)</h3>
+<div class="media-box" id="module-media"></div>
+<div id="module-content" style="font-size:1.05rem;margin-bottom:15px"></div>
+<div id="question-area" style="border-top:2px solid #e1ecf7;padding-top:15px">
+<h4 id="question-text" style="color:#0f4c81"></h4>
+<div id="options-container"></div>
+</div>
+<div id="feedback-area" class="hidden"></div>
+</div>
+<div id="practical-drill-area" class="drill-box hidden">
+<div class="drill-header">🏃‍♀️ ثانياً: التدريب المهاري العملي التطبيقي</div>
+<div class="media-box" id="drill-media"></div>
+<div id="drill-steps" style="font-size:1.05rem;margin-bottom:10px"></div>
+<div id="drill-reps" class="reps-badge"></div>
+<label style="display:block;margin-top:12px;font-weight:bold;cursor:pointer;background:#fff;padding:10px;border-radius:8px;border:1px solid #f4a261">
+<input type="checkbox" id="drill-confirm" onchange="toggleNextBtn()"> أقر بأنني شاهدت الشرح والتدريب وقمت بأداء التكرارات المهارية بنجاح ✅
+</label>
+</div>
+<div class="nav-row">
+<button type="button" id="prev-btn" class="btn btn-outline" onclick="prevStep()">➡️ السابق</button>
+<button type="button" id="next-btn" class="btn btn-success hidden" onclick="nextStep()">التالي ⬅️</button>
+</div>
+</div>
+
+<div id="screen-summary" class="card hidden" style="text-align:center">
+<div style="font-size:3.5rem">🏆</div>
+<h2>أحسنتِ يا بطلة! أتممتِ الدرس بنجاح</h2>
+<p id="summary-details" style="font-size:1.1rem"></p>
+<div id="summary-stats" style="background:#f8f9fa;padding:15px;border-radius:12px;margin:15px 0;text-align:right"></div>
+<button type="button" class="btn" onclick="backToSkills()">العودة لقائمة الدروس 🔄</button>
+</div>
+
+<div id="screen-researcher" class="card hidden">
+<h2>📊 سجل أداء التلميذات (بيانات البحث)</h2>
+<div style="overflow-x:auto">
+<table id="results-table"><thead><tr><th>اسم التلميذة</th><th>الفصل</th><th>الدرس</th><th>القبلي</th><th>المسارات العلاجية</th><th>حالة الإنجاز</th></tr></thead><tbody></tbody></table>
+</div>
+<button type="button" class="btn btn-success" onclick="exportToCSV()">📥 تحميل البيانات كملف Excel (CSV)</button>
+<button type="button" class="btn btn-danger" onclick="clearData()">🗑️ مسح السجل</button>
+<button type="button" class="btn btn-outline" onclick="showScreen('screen-login')">العودة للرئيسية</button>
+</div>
+</div>
+<script>
+const courseData={
+f1:{
+title:"الدرس (1): الضربة الأمامية - تعليم المهارة وتدريبات متدرجة",
+pretest:[
+{q:"ما هي طريقة مسك المضرب الصحيحة في الضربة الأمامية المستقيمة؟",options:["مسكة المصافحة (Shakehand) مع استرخاء الرسغ","القبض بشدة على عنق المضرب","إبعاد السبابة خارج المضرب تماماً"],correct:0},
+{q:"كيف يكون وضع القدمين في وقفة الاستعداد للضربة الأمامية (للاعبة اليمنى)؟",options:["القدم اليسرى متقدمة قليلاً للأمام مع ثني الركبتين","القدم اليمنى متقدمة للأمام","القدمان متلاصقتان ومفرودتان"],correct:0}
+],
+modules:[
+{
+title:"الدرس (1): التعليم الأساسي والتدريبات المتدرجة للضربة الأمامية",
+mediaType:"embed",mediaUrl:"https://dailymotion.com",
+content:"<strong>المراحل التعليمية للمهارة:</strong><br>• <strong>الاستعداد:</strong> مسكة المصافحة، تقدم القدم اليسرى قليلاً، ثني الركبتين.<br>• <strong>المرجحة والضرب:</strong> سحب الذراع للخلف مع لف الجذع، وضرب الكرة أمام الجسم في أعلى نقطة ارتداد.<br>• <strong>المتابعة:</strong> استمرار المضرب للأمام وللأعلى أمام الجبهة ثم العودة للاستعداد.",
+question:"أين يتم ضرب الكرة في الضربة الأمامية المستقيمة؟",
+options:["أمام الجسم عند أعلى نقطة ارتداد للكرة","خلف الجسم","بعد سقوط الكرة أسفل الطاولة"],correct:0,
+remedial:{text:"💡 تذكري يا بطلة: الانتظار حتى تصل الكرة لأعلى نقطة ارتداد أمام جسمكِ يمنحكِ أفضل تحكم لتوجيهها فوق الشبكة.",altQuestion:"سؤال تأكيدي: أين تنتهي حركة المضرب في مرحلة المتابعة؟",altOptions:["أمام الوجه (بمحاذاة الجبهة)","خلف الظهر","بجانب الركبة"],altCorrect:0},
+enrichment:"🌟 ممتازة! الآن ابدئي بالتدريبات المتدرجة من السهل إلى الصعب بالأسفل.",
+drill:{mediaType:"video",mediaUrl:"",steps:"<strong>التدريبات المهارية المتدرجة (من البسيط للمركب):</strong><br>• <strong>التدريب (1 - من الثبات):</strong> أداء وقفة الاستعداد وحركة الضربة بدون كرة أمام المرآة (15 تكراراً).<br>• <strong>التدريب (2 - التوافق):</strong> إسقاط الكرة باليد على الطاولة وضربها بالضربة الأمامية بعد ارتدادها (15 كرة).<br>• <strong>التدريب (3 - كرات موجهة):</strong> استقبال كرات بسيطة وبطيئة من الزميلة وإعادتها لمنتصف الطاولة (20 كرة).",reps:"التكرار الإجمالي: 3 تدريبات متدرجة (50 تكراراً)"}
+}
+]
+},
+f2:{
+title:"الدرس (2): الضربة الأمامية - معلومات متعمقة وتدريبات متقدمة",
+pretest:[
+{q:"من أين تأتي القوة الأساسية في الضربة الأمامية المستقيمة المتقدمة؟",options:["من نقل وزن الجسم من القدم الخلفية للأمامية مع دوران الجذع","من حركة الرسغ فقط","من القفز لأعلى أثناء الضرب"],correct:0},
+{q:"لماذا نميل وجه المضرب قليلاً للأمام لحظة ضرب الكرة المستقيمة؟",options:["للتحكم في مسار الكرة ومنع خروجها خارج الطاولة","لإبطاء سرعة الكرة تماماً","لجعل الكرة ترتفع عالياً جداً"],correct:0}
+],
+modules:[
+{
+title:"الدرس (2): المعلومات الفنية المتعمقة والتدريبات المتقدمة",
+mediaType:"image",mediaUrl:"",
+content:"<strong>معلومات فنية متقدمة لإتقان الأداء:</strong><br>• <strong>نقل مركز الثقل:</strong> يبدأ الوزن على القدم اليمنى (الخلفية) وينتقل لليسرى (الأمامية) لحظة الضرب.<br>• <strong>زاوية المضرب:</strong> إغلاق وجه المضرب قليلاً للأمام يضمن انخفاض مسار الكرة فوق الشبكة مباشرة.<br>• <strong>الإيقاع والربط:</strong> العودة الفورية لمركز الطاولة بخطوات جانبية قصيرة دون تقاطع القدمين.",
+question:"ما هي النتيجة المترتبة على بقاء وجه المضرب مفتوحاً لأعلى أثناء الضرب السريع؟",
+options:["تطير الكرة عالياً وتخرج خارج حدود طاولة المنافس","تسقط الكرة في الشبكة","تزداد دقة توجيه الكرة"],correct:0,
+remedial:{text:"💡 انتبهي: كلما زادت سرعة الكرة، احتجتِ لإمالة وجه المضرب قليلاً للأمام للسيطرة عليها وإسقاطها داخل الطاولة.",altQuestion:"سؤال تأكيدي: كيف يكون انتقال وزن الجسم في الضربة الأمامية المتقدمة؟",altOptions:["من القدم الخلفية إلى القدم الأمامية","من الأمام للخلف","لا ينتقل وزن الجسم"],altCorrect:0},
+enrichment:"🌟 رائعة! انتقلي الآن لتنفيذ التدريبات المتقدمة بالأسفل.",
+drill:{mediaType:"video",mediaUrl:"",steps:"<strong>التدريبات المهارية المتقدمة:</strong><br>• <strong>التدريب (1 - التوجيه):</strong> ضرب 20 كرة موجهة نحو الزاوية اليمنى ثم اليسرى لطاولة المنافس.<br>• <strong>التدريب (2 - التحرك):</strong> أداء الضربة الأمامية مع التحرك الجانبي خطوتين يميناً ويساراً (20 كرة).<br>• <strong>التدريب (3 - الاستمرارية):</strong> تبادل مستمر وسريع للضربة الأمامية مع الزميلة (أكبر عدد من الكرات المتتالية دون خطأ).",reps:"التكرار الإجمالي: 3 تدريبات متقدمة (60 كرة تطبيقية)"}
+}
+]
+},
+b1:{
+title:"الدرس (3): الضربة الخلفية - تعليم المهارة وتدريبات متدرجة",
+pretest:[
+{q:"أين يكون وضع المضرب في بداية الضربة الخلفية المستقيمة؟",options:["أمام منتصف الجسم (منطقة البطن)","خلف الظهر","فوق الرأس"],correct:0}
+],
+modules:[
+{
+title:"الدرس (3): التعليم الأساسي والتدريبات المتدرجة للضربة الخلفية",
+mediaType:"image",mediaUrl:"backhand.jpg",
+content:"<strong>المراحل التعليمية للمهارة:</strong><br>• <strong>الاستعداد:</strong> الوقوف موازياً لطرف الطاولة، القدمان باتساع الكتفين، والمضرب أمام البطن.<br>• <strong>المرجحة والضرب:</strong> سحب الساعد للبطن ثم دفعه للأمام وللأعلى لمقابلة الكرة أمام الجسم.<br>• <strong>المتابعة:</strong> استمرار المضرب للأمام وللأعلى أمام الصدر ثم العودة للاستعداد.",
+question:"كيف يكون اتجاه القدمين بالنسبة لطرف الطاولة في الضربة الخلفية؟",
+options:["موازياً للحد النهائي للطاولة تقريباً","عمودياً تماماً على الطاولة","متقاطعتين"],correct:0,
+remedial:{text:"💡 تذكري: الوقوف موازياً لطرف الطاولة مع وضع المضرب أمام البطن يمنح الساعد حرية الحركة للأمام.",altQuestion:"سؤال تأكيدي: أي جزء من الذراع يدفع المضرب للأمام في الضربة الخلفية؟",altOptions:["الساعد والرسغ مع ثبات المرفق","الكتف فقط","الذراع مفرود بالكامل"],altCorrect:0},
+enrichment:"🌟 ممتازة! ابدئي بالتدريبات المتدرجة للضربة الخلفية بالأسفل.",
+drill:{mediaType:"video",mediaUrl:"",steps:"<strong>التدريبات المهارية المتدرجة:</strong><br>• <strong>التدريب (1 - من الثبات):</strong> أداء حركة الساعد والرسغ بدون كرة أمام المرآة (15 تكراراً).<br>• <strong>التدريب (2 - التوافق):</strong> إسقاط الكرة على الطاولة وضربها بالضربة الخلفية بعد الارتداد (15 كرة).<br>• <strong>التدريب (3 - كرات موجهة):</strong> استقبال كرات بطيئة أمام منتصف الجسم وإعادتها (20 كرة).",reps:"التكرار الإجمالي: 3 تدريبات متدرجة (50 تكراراً)"}
+}
+]
+},
+b2:{
+title:"الدرس (4): الضربة الخلفية - معلومات متعمقة وتدريبات متقدمة",
+pretest:[
+{q:"ما هو دور المرفق (الكوع) أثناء أداء الضربة الخلفية المتقدمة؟",options:["يعمل كمفصل ارتكاز ثابت قريب من الجسم لضمان الدقة","يتحرك بعيداً عن الجسم للخلف","يرتفع فوق مستوى الكتف"],correct:0}
+],
+modules:[
+{
+title:"الدرس (4): المعلومات الفنية المتعمقة والتدريبات المتقدمة",
+mediaType:"image",mediaUrl:"backhand.jpg",
+content:"<strong>معلومات فنية متقدمة لإتقان الأداء:</strong><br>• <strong>نقطة الارتكاز:</strong> ثبات المرفق قريباً من الجذع يمنع تشتت الكرة ويزيد الدقة.<br>• <strong>حركة الرسغ:</strong> إضافة لمسة سريعة من الرسغ للأمام لحظة ملامسة الكرة تزيد من سرعتها.<br>• <strong>التوقيت المبكر:</strong> ضرب الكرة عند قمة الارتداد يضغط على المنافس ويقلل زمن استجابته.",
+question:"كيف نزيد من سرعة الكرة ودقتها في الضربة الخلفية المستقيمة المتقدمة؟",
+options:["بثبات المرفق واستخدام حركة سريعة من الساعد والرسغ عند قمة الارتداد","بفرد الذراع بالكامل للخلف","بضرب الكرة بعد هبوطها أسفل الطاولة"],correct:0,
+remedial:{text:"💡 انتبهي: السر في قوة الضربة الخلفية المتقدمة هو ثبات المرفق وانطلاق الساعد والرسغ للأمام بسرعة.",altQuestion:"سؤال تأكيدي: متى نضرب الكرة لتحقيق أفضل ضغط هجومي؟",altOptions:["عند قمة ارتداد الكرة مباشرة","بعد ارتدادها مرتين","عندما تبتعد عن الطاولة"],altCorrect:0},
+enrichment:"🌟 بطلة! نفذي الآن التدريبات المتقدمة للضربة الخلفية.",
+drill:{mediaType:"video",mediaUrl:"",steps:"<strong>التدريبات المهارية المتقدمة:</strong><br>• <strong>التدريب (1 - التوجيه):</strong> توجيه 20 كرة خلفية نحو خط المنتصف والزاوية اليسرى للمنافس.<br>• <strong>التدريب (2 - السرعة):</strong> أداء 20 ضربة خلفية متتالية بإيقاع سريع ومستمر.<br>• <strong>التدريب (3 - المواقف):</strong> صد وضرب الكرات السريعة القادمة في منتصف الجسم (20 كرة).",reps:"التكرار الإجمالي: 3 تدريبات متقدمة (60 كرة تطبيقية)"}
+}
+]
+},
+m1:{
+title:"الدرس (5): دمج المهارتين - تعليم الربط وتدريبات متدرجة",
+pretest:[
+{q:"ما هو الأساس الحركي للانتقال السليم بين الضربة الأمامية والخلفية؟",options:["العودة السريعة لوقفة الاستعداد والتحرك بخطوات جانبية قصيرة","تقاطع القدمين أثناء الجري","تغيير طريقة مسك المضرب"],correct:0}
+],
+modules:[
+{
+title:"الدرس (5): تعليم الربط والتدريبات المتدرجة لدمج المهارتين",
+mediaType:"image",mediaUrl:"",
+content:"<strong>أساسيات الدمج المتدرج:</strong><br>• أداء الضربة الأمامية من الجانب الأيمن ثم العودة للمنتصف.<br>• وضع المضرب أمام البطن أثناء التحرك الجانبي للاستعداد للضربة الخلفية.<br>• الحفاظ على ثبات مستوى الركبتين (منخفضتين) طوال فترة الانتقال.",
+question:"ماذا يحدث إذا ارتفع مستوى الجسم (فرد الركبتين) أثناء الانتقال بين الضربتين؟",
+options:["يقل التوازن وتبطؤ حركة القدمين الجانبية","تزداد سرعة الضربة","يتحسن رد الفعل"],correct:0,
+remedial:{text:"💡 تذكري: الحفاظ على انثناء الركبتين أثناء التحرك الجانبي يجعلكِ جاهزة لضرب الكرة في أي لحظة.",altQuestion:"سؤال تأكيدي: كيف تتحرك القدمان عند الربط بين الضربتين؟",altOptions:["خطوات جانبية قصيرة وسريعة دون تقاطع","القفز في المكان","تقاطع القدمين"],altCorrect:0},
+enrichment:"🌟 رائعة! ابدئي التدريبات المتدرجة لدمج المهارتين بالأسفل.",
+drill:{mediaType:"video",mediaUrl:"",steps:"<strong>التدريبات المتدرجة للدمج:</strong><br>• <strong>التدريب (1 - حركي بدون كرة):</strong> أداء ضربة أمامية + خطوة جانبية + ضربة خلفية في الهواء (15 دورة).<br>• <strong>التدريب (2 - تبادل بطيء):</strong> استقبال كرة يميناً (أمامية) ثم كرة يساراً (خلفية) بإيقاع منتظم (20 كرة).<br>• <strong>التدريب (3 - التثبيت):</strong> تكرار نمط (2 أمامية + 2 خلفية) بدقة فوق الشبكة (20 كرة).",reps:"التكرار الإجمالي: 3 تدريبات متدرجة للدمج"}
+}
+]
+},
+m2:{
+title:"الدرس (6): دمج المهارتين - معلومات تكتيكية وتدريبات متقدمة",
+pretest:[
+{q:"عندما تأتي كرة سريعة مفاجئة في منتصف الجسم، أي ضربة نختار؟",options:["الضربة الخلفية المستقيمة لأنها الأسرع في رد الفعل أمام الجسم","الضربة الأمامية دائماً","التراجع للخلف"],correct:0}
+],
+modules:[
+{
+title:"الدرس (6): المعلومات التكتيكية والتدريبات المتقدمة للدمج",
+mediaType:"image",mediaUrl:"",
+content:"<strong>التوظيف التكتيكي المتقدم:</strong><br>• <strong>الاستجابة الفورية:</strong> قراءة اتجاه مضرب المنافس قبل خروج الكرة لتحديد الضربة المناسبة.<br>• <strong>التنويع الهجومي:</strong> الدمج بين الضربة الخلفية السريعة لفتح الملعب، ثم الحسم بالضربة الأمامية القوية.<br>• <strong>التحكم في الزوايا:</strong> توجيه الكرات في زوايا مختلفة لإجبار المنافس على التحرك.",
+question:"ما الهدف التكتيكي من التنويع بين الضربة الأمامية والخلفية أثناء المباراة؟",
+options:["إرباك المنافس وإجباره على التحرك وفقدان التوازن","إطالة وقت المباراة فقط","تغيير المضرب"],correct:0,
+remedial:{text:"💡 انتبهي: التنويع بين الضربتين وتوزيع الكرات في زوايا الطاولة يشتت تركيز المنافس ويمنحكِ النقطة.",altQuestion:"سؤال تأكيدي: على ماذا يعتمد التبادل المتقدم العشوائي؟",altOptions:["سرعة التمييز البصري والانتقال السريع بين المهارتين","ضرب الكرة عشوائياً بأقصى قوة","الوقوف في زاوية واحدة"],altCorrect:0},
+enrichment:"🌟 بطلة متميزة! أتممتِ جميع الدروس بنجاح، نفذي التدريب التنافسي الختامي.",
+drill:{mediaType:"video",mediaUrl:"",steps:"<strong>التدريبات المتقدمة للدمج:</strong><br>• <strong>التدريب (1 - عشوائي):</strong> استقبال 25 كرة متنوعة الاتجاه (يمين، منتصف، يسار) والتصرف بالضربة المناسبة.<br>• <strong>التدريب (2 - تكتيكي):</strong> أداء ضربتين خلفيتين متتاليتين ثم الدوران وأداء ضربة أمامية هجومية (15 مرة).<br>• <strong>التدريب (3 - تطبيقي):</strong> لعب شوط كامل من 11 نقطة بتطبيق الدمج بين المهارتين.",reps:"التكرار الإجمالي: 3 تدريبات متقدمة + شوط تطبيقي"}
+}
+]
+}
+};
+let state={studentName:"",studentClass:"",currentSkill:null,pretestScore:0,currentModuleIdx:0,remedialCount:0,inRemedialMode:false};
+function showScreen(id){document.querySelectorAll('.card').forEach(c=>c.classList.add('hidden'));document.getElementById(id).classList.remove('hidden')}
+function startApp(){const n=document.getElementById('student-name').value.trim(),c=document.getElementById('student-class').value.trim();if(!n||!c){alert("من فضلك اكتبي اسمكِ وفصلكِ أولاً!");return}state.studentName=n;state.studentClass=c;document.getElementById('display-name').innerText=n;showScreen('screen-skills')}
+function selectSkill(k){state.currentSkill=k;state.pretestScore=0;state.currentModuleIdx=0;state.remedialCount=0;state.inRemedialMode=false;const s=courseData[k];document.getElementById('pretest-skill-title').innerText=s.title;let h="";s.pretest.forEach((it,i)=>{h+=`<div style="margin-bottom:15px;background:#f8f9fa;padding:12px;border-radius:10px"><p style="font-weight:bold;margin-top:0">${i+1}. ${it.q}</p>`;it.options.forEach((o,oi)=>{h+=`<label style="display:block;margin:8px 0;cursor:pointer"><input type="radio" name="pre_${i}" value="${oi}"> ${o}</label>`});h+=`</div>`});document.getElementById('pretest-container').innerHTML=h;showScreen('screen-pretest')}
+function submitPretest(){const s=courseData[state.currentSkill];let sc=0;for(let i=0;i<s.pretest.length;i++){const sel=document.querySelector(`input[name="pre_${i}"]:checked`);if(!sel){alert("من فضلك أجيبي عن جميع أسئلة تحديد المستوى!");return}if(parseInt(sel.value)===s.pretest[i].correct)sc++}state.pretestScore=sc;loadModule()}
+function loadModule(){const s=courseData[state.currentSkill],m=s.modules[state.currentModuleIdx];state.inRemedialMode=false;document.getElementById('progress-fill').style.width=((state.currentModuleIdx+1)/s.modules.length)*100+"%";document.getElementById('module-badge').className="badge badge-micro";document.getElementById('module-badge').innerText="وحدة تعلم مصغرة تكيفية (معرفي + مهاري)";document.getElementById('module-title').innerText=m.title;const mb=document.getElementById('module-media');if(m.mediaUrl&&m.mediaUrl.trim()!==""){mb.innerHTML=m.mediaType==="embed"?`<iframe src="${m.mediaUrl}" style="width:100%;height:315px;border:none;border-radius:10px" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>`:m.mediaType==="video"?`<video controls src="${m.mediaUrl}"></video>`:`<img src="${m.mediaUrl}" alt="صورة توضيحية">`}else{mb.innerHTML=`<p style="color:#666;margin:0">📷 (مساحة الصورة/الفيديو التوضيحي للجانب المعرفي)</p>`}document.getElementById('module-content').innerHTML=m.content;renderQuestion(m.question,m.options,m.correct);document.getElementById('feedback-area').classList.add('hidden');document.getElementById('practical-drill-area').classList.add('hidden');document.getElementById('drill-confirm').checked=false;document.getElementById('next-btn').classList.add('hidden');showScreen('screen-module')}
+function renderQuestion(qt,opts,ci){document.getElementById('question-text').innerText="❓ اختبري فهمكِ المعرفي: "+qt;let h="";opts.forEach((o,i)=>{h+=`<button type="button" class="option-btn" onclick="checkAnswer(${i},${ci})">${o}</button>`});document.getElementById('options-container').innerHTML=h}
+function checkAnswer(si,ci){const s=courseData[state.currentSkill],m=s.modules[state.currentModuleIdx],fb=document.getElementById('feedback-area');fb.classList.remove('hidden');document.querySelectorAll('.option-btn').forEach(b=>b.disabled=true);if(si===ci){fb.className="feedback-box feedback-success";fb.innerHTML=!state.inRemedialMode?`✅ إجابة صحيحة وممتازة!<br><span style="font-size:.9rem">${m.enrichment}</span>`:`✅ أحسنتِ! الآن أتقنتِ الجانب المعرفي، انتقلي للتدريب المهاري بالأسفل.`;showPracticalDrill(m.drill)}else{state.remedialCount++;state.inRemedialMode=true;fb.className="feedback-box feedback-error";fb.innerHTML=`❌ إجابة غير دقيقة.. سننتقل لمسار علاجي مبسط:<br><br>${m.remedial.text}`;setTimeout(()=>{document.getElementById('module-badge').className="badge badge-remedial";document.getElementById('module-badge').innerText="مسار تكيفي علاجي لإتقان المفهوم";renderQuestion(m.remedial.altQuestion,m.remedial.altOptions,m.remedial.altCorrect)},1200)}}
+function showPracticalDrill(d){const area=document.getElementById('practical-drill-area'),dm=document.getElementById('drill-media');area.classList.remove('hidden');if(d.mediaUrl&&d.mediaUrl.trim()!==""){dm.innerHTML=d.mediaType==="embed"?`<iframe src="${d.mediaUrl}" style="width:100%;height:315px;border:none;border-radius:10px" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>`:d.mediaType==="video"?`<video controls src="${d.mediaUrl}"></video>`:`<img src="${d.mediaUrl}" alt="فيديو التدريب المهاري">`}else{dm.innerHTML=`<p style="color:#d62828;margin:0">🎥 (مساحة فيديو الأداء المهاري العملي للتمرين)</p>`}document.getElementById('drill-steps').innerHTML=d.steps;document.getElementById('drill-reps').innerText=d.reps}
+function toggleNextBtn(){const chk=document.getElementById('drill-confirm').checked,btn=document.getElementById('next-btn');if(chk){btn.classList.remove('hidden')}else{btn.classList.add('hidden')}}
+function prevStep(){if(state.currentModuleIdx>0){state.currentModuleIdx--;loadModule()}else{showScreen('screen-skills')}}
+function nextStep(){const s=courseData[state.currentSkill];state.currentModuleIdx++;if(state.currentModuleIdx<s.modules.length){loadModule()}else{finishSkill()}}
+function finishSkill(){const s=courseData[state.currentSkill];document.getElementById('summary-details').innerText=`أتممتِ الجانب المعرفي والتدريبات المهارية لـ (${s.title}) بنجاح.`;document.getElementById('summary-stats').innerHTML=`<p><strong>👤 اسم التلميذة:</strong> ${state.studentName}</p><p><strong>📝 درجة الاختبار القبلي:</strong> ${state.pretestScore} من ${s.pretest.length}</p><p><strong>🔄 عدد المسارات العلاجية:</strong> ${state.remedialCount}</p><p><strong>🏃‍♀️ التدريبات المهارية العملية:</strong> مكتملة بالكامل ✅</p>`;saveResult();showScreen('screen-summary')}
+function backToSkills(){showScreen('screen-skills')}
+function saveResult(){let r=JSON.parse(localStorage.getItem('tt_research_data')||"[]");r.push({name:state.studentName,sClass:state.studentClass,skill:courseData[state.currentSkill].title,pretest:`${state.pretestScore}/${courseData[state.currentSkill].pretest.length}`,remedial:state.remedialCount,status:"مُتقن (معرفي + مهاري)"});localStorage.setItem('tt_research_data',JSON.stringify(r))}
+function showResearcherPanel(){let r=JSON.parse(localStorage.getItem('tt_research_data')||"[]");const tb=document.querySelector('#results-table tbody');tb.innerHTML="";r.forEach(x=>{tb.innerHTML+=`<tr><td>${x.name}</td><td>${x.sClass}</td><td>${x.skill}</td><td>${x.pretest}</td><td>${x.remedial}</td><td>${x.status}</td></tr>`});showScreen('screen-researcher')}
+function exportToCSV(){let r=JSON.parse(localStorage.getItem('tt_research_data')||"[]");if(r.length===0){alert("لا توجد بيانات مسجلة بعد!");return}let csv="\uFEFFاسم التلميذة,الفصل,الدرس,الاختبار القبلي,عدد المسارات العلاجية,حالة الإنجاز\n";r.forEach(x=>{csv+=`"${x.name}","${x.sClass}","${x.skill}","${x.pretest}",${x.remedial},"${x.status}"\n`});const b=new Blob([csv],{type:'text/csv;charset=utf-8;'}),l=document.createElement("a");l.href=URL.createObjectURL(b);l.download="نتائج_البحث_تنس_الطاولة.csv";l.click()}
+function clearData(){if(confirm("هل أنتِ متأكدة من مسح جميع سجلات التلميذات؟")){localStorage.removeItem('tt_research_data');showResearcherPanel()}}
+</script>
+</body>
+</html>
